@@ -1,0 +1,16 @@
+{
+  "checkpoint": "runs/comparison_20261125/baseline/best_model.pt",
+  "data_dir": "data",
+  "output_dir": "runs/gradcam_baseline",
+  "examples_per_group": 4,
+  "batch_size": 64,
+  "device": "cuda",
+  "checkpoint_epoch": 27,
+  "target_layer": "features[8]",
+  "target_class": "predicted",
+  "selection": "first correct and incorrect samples in test order",
+  "sample_counts": {
+    "correct": 4,
+    "incorrect": 4
+  }
+}

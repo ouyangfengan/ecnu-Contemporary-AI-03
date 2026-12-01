@@ -1,0 +1,6 @@
+strategy,run_dir,mixup,color_jitter,random_erasing,best_val_accuracy,best_val_loss,test_accuracy,best_epoch,epochs_completed,stopped_early,training_seconds
+baseline,baseline,False,False,False,0.8228,0.5290592497229576,0.8111,27,30,False,1083.6993182000006
+mixup,mixup,True,False,False,0.8147,0.5609143227577209,0.8144,27,30,False,1320.8916759999993
+color_jitter,color_jitter,False,True,False,0.8086,0.5621241440296173,0.8018,22,26,True,1738.2468396000004
+random_erasing,random_erasing,False,False,True,0.8077,0.5561604662418366,0.8013,27,30,False,1298.7630055000009
+all,all_retry1,True,True,True,0.7969,0.6303452170372009,0.7861,25,30,False,1780.3222128000016

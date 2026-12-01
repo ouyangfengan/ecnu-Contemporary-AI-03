@@ -1,0 +1,21 @@
+{
+  "best_epoch": 37,
+  "epochs_completed": 37,
+  "stopped_early": true,
+  "best_val_accuracy": 0.8394,
+  "best_val_loss": 0.47643489747047424,
+  "test_accuracy": 0.8354,
+  "training_seconds": 1992.2421441000001,
+  "class_accuracy": {
+    "airplane": 0.861,
+    "automobile": 0.931,
+    "bird": 0.765,
+    "cat": 0.665,
+    "deer": 0.823,
+    "dog": 0.748,
+    "frog": 0.898,
+    "horse": 0.857,
+    "ship": 0.915,
+    "truck": 0.891
+  }
+}

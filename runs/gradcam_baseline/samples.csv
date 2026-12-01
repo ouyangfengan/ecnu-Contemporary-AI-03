@@ -1,0 +1,9 @@
+group,test_index,true_label,predicted_label,confidence
+correct,0,cat,cat,0.8924649953842163
+correct,2,ship,ship,0.9777845144271851
+correct,3,airplane,airplane,0.6113441586494446
+correct,4,frog,frog,0.9996795654296875
+incorrect,1,ship,automobile,0.6243588924407959
+incorrect,6,automobile,truck,0.8279579877853394
+incorrect,7,frog,bird,0.46850112080574036
+incorrect,22,deer,airplane,0.5486350655555725

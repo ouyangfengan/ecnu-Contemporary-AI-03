@@ -1,0 +1,10 @@
+﻿strategy,seed,best_val_accuracy,best_epoch,epochs_completed,stopped_early,run_directory
+固定学习率,42,0.8228,27,32,True,runs\baseline_50epochs
+固定学习率,123,0.8277,31,36,True,runs\lr_multiseed_123_fixed
+固定学习率,2024,0.8293,37,39,True,runs\lr_multiseed_2024_fixed
+调度耐心值 1,42,0.8446,37,42,True,runs\plateau_patience1_50epochs
+调度耐心值 1,123,0.8394,37,37,True,runs\lr_multiseed_123_patience1
+调度耐心值 1,2024,0.8268,38,38,True,runs\lr_multiseed_2024_patience1
+调度耐心值 2,42,0.8511,49,50,False,runs\plateau_patience2_50epochs
+调度耐心值 2,123,0.8456,44,49,True,runs\lr_multiseed_123_patience2
+调度耐心值 2,2024,0.8506,49,50,False,runs\lr_multiseed_2024_patience2

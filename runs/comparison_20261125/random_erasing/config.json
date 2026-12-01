@@ -1,0 +1,21 @@
+{
+  "data_dir": "data",
+  "output_dir": "runs\\comparison_20261125\\random_erasing",
+  "epochs": 30,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "mixup_alpha": 0.0,
+  "color_jitter": false,
+  "random_erasing": true,
+  "early_stopping_patience": 5,
+  "early_stopping_min_delta": 0.001,
+  "seed": 42,
+  "device": "cuda",
+  "device_name": "NVIDIA GeForce GTX 1650",
+  "torch_version": "2.0.1+cu117",
+  "cuda_version": "11.7",
+  "train_size": 40000,
+  "validation_size": 10000,
+  "test_size": 10000,
+  "parameters": 357258
+}
