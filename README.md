@@ -1,8 +1,8 @@
 # CIFAR-10 图像分类基础实验
 
-## 报告与实验结果
+## 实验结果
 
-- `李昭其_当代人工智能实验报告三.docx` 为实验报告；`runs/baseline_50epochs` 包含固定学习率基准的训练曲线、混淆矩阵及误分类记录。
+- `runs/baseline_50epochs` 包含固定学习率基准的训练曲线、混淆矩阵及误分类记录。
 - `runs/comparison_20261125/comparison.csv` 汇总五组增强对照；全部增强组使用 `all_retry1` 的结果。`runs/20261112_132359` 为未启用早停的原有增强基准，`runs/color_jitter_no_early_stop` 为色彩抖动关闭早停的补测。
 - `runs/plateau_baseline`、`runs/plateau_patience1` 及带 `50epochs`、`70epochs` 后缀的目录记录学习率调度对照。70 轮是上限：耐心值 1 在第 42 轮早停，最佳验证准确率为 84.46%；耐心值 2 在第 56 轮早停，最佳验证准确率为 85.31%。
 - `学习率调度_多随机种子.csv` 和对应图片汇总 50 轮上限下三个种子的结果，其他种子的原始记录位于 `runs/lr_multiseed_*`。`runs/gradcam_baseline` 包含基准模型的 Grad-CAM 结果。
